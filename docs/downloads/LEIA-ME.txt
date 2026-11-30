@@ -1,0 +1,9 @@
+ORVEX Browser — instalador público
+
+Coloque nesta pasta o instalador oficial com o nome exato:
+ORVEX Browser-Setup-1.0.0.exe
+
+Depois, gere novamente o site (npm run build) e publique a nova versão.
+O botão de download detecta automaticamente quando esse arquivo está disponível.
+
+Este pacote do site não inclui o executável do navegador.
